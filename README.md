@@ -53,7 +53,6 @@
 
 - RAG & LLM Applications
 - SQL & Data Engineering
-- Advanced DSA
 - System Design Basics
 
 ---
