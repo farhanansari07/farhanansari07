@@ -85,8 +85,4 @@ Team project (Google Solution Challenge) — React web app that recommends suita
 
 ⭐"First, solve the problem. Then, write the code."⭐
 
-## 🐍 Contribution Snake
-
-![Snake animation](https://github.com/farhanansari07/farhanansari07/raw/output/github-contribution-grid-snake.svg)
-
 ![Profile Views](https://komarev.com/ghpvc/?username=farhanansari07&label=Profile%20Views&color=0e75b6&style=for-the-badge)
